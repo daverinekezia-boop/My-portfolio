@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- saved from url=(0040)http://127.0.0.1:5500/index.html#contact -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Essence Perfumes</title>
+    <link rel="stylesheet" href="./Royal Essence Perfumes_files/style.css">
+</head>
+<body>
+    <!-- Header -->
+     <header> <div class="logo section">
+        <div class="logo">RE</div>
+        <h1>Royal Essence</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="http://127.0.0.1:5500/index.html#home">HOME</a></li>
+                <li><a href="http://127.0.0.1:5500/index.html#about">ABOUT</a></li>
+                <li><a href="http://127.0.0.1:5500/index.html#products">PERFUMES</a></li>
+                <li><a href="http://127.0.0.1:5500/index.html#contact">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+ <!-- index -->
+  <section class="index" id="HOME">
+    <h2>Luxury Fragnances for Elegant Living</h2>
+    <p>
+        Discover premium perfumes crafted with rich scents, elegance, and sophistication.
+    </p>
+    <a href="http://127.0.0.1:5500/index.html#products" class="btn">Shop Now</a>
+  </section>
+  <!-- About -->
+   <section class="about" id="ABOUT">
+    <h2>About Royal Essence</h2>
+    <p>This is aluxury perfume brand dedicated to creating long-lasting and premium fragrances for men and women.
+our perfumes are inspired by elegance,confidence and beauty.
+    </p>
+   </section>
+   <!-- products -->
+    <section class="products" id="PRODUCTS">
+    <h2>Our Luxury Perfumes</h2>
+ <div class="product container">
+    <div class="card">
+        <h3>Golden Oud</h3>
+        <p>A rich and powerful fragnance with warm oud and sweet vanilla notes.</p>
+    </div>
+    <div class="card">
+        <h3>Velvet Rose</h3>
+  <p>
+    A soft floral perfume designed for elegance and romance.
+  </p>
+    </div>
+</div>
+    </section>
+    <!-- contact -->
+     <h2>CONTACT US</h2>
+     <section class="contact" id="CONTACT">
+     <p>Email:royalessence@gmail.com</p>
+     <p>Phone:+256750582277</p>
+    </section>
+    <!-- footer -->
+     <footer>
+        <p>©2026 Royal Essence Perfumes| All Rights Reserved</p>
+     </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
